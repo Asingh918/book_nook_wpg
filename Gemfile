@@ -18,7 +18,7 @@ gem "sassc-rails"
 gem "ransack", "~> 4.0"
 
 # Image uploads
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 
 group :development, :test do
   gem "debug", platforms: %i[ mri windows ], require: "debug/prelude"
